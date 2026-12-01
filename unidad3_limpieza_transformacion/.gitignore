@@ -1,0 +1,11 @@
+# Workbook público de 43,5 MB; descargarlo desde UCI en cada entorno.
+online_retail_II.xlsx
+online_retail_ii.xlsx
+
+# El CSV completo generado supera el tamaño práctico para versionarlo.
+salidas/online_retail_ii_limpio.csv
+
+# Entorno local de Python y cachés.
+.venv/
+__pycache__/
+*.py[cod]
