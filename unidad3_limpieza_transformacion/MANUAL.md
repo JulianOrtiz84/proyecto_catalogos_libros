@@ -72,31 +72,9 @@ El HTML se puede abrir con un navegador. El informe enlaza la carpeta planificad
 
 La suma mensual es una suma bruta de cantidad por precio para líneas positivas no canceladas. No es utilidad, ingreso neto ni una medida ajustada por devoluciones.
 
-## 7. Publicarlo desde VS Code
-
-Reutilizaremos el repositorio público de la Unidad 2: `JulianOrtiz84/proyecto_catalogos_libros`. Conserva sus archivos y copia este proyecto dentro de una carpeta nueva llamada `unidad3_limpieza_transformacion`.
-
-1. Abre en VS Code la carpeta raíz local del repositorio `proyecto_catalogos_libros` que ya tiene GitHub configurado.
-2. Copia dentro de ella la carpeta del ejercicio y confirma que se llame `unidad3_limpieza_transformacion`.
-3. Abre **Control de código fuente**. Deben aparecer el `.py`, `.md`, `requirements.txt`, las imágenes y el HTML.
-4. Confirma que `online_retail_II.xlsx` y `salidas/online_retail_ii_limpio.csv` no aparezcan en los cambios para publicar. El `.gitignore` incluido los excluye.
-5. Revisa los archivos que vas a incluir y selecciona **+** para prepararlos.
-6. Escribe el mensaje `Agrega ejercicio de limpieza de datos de Unidad 3` y selecciona **Confirmación**.
-7. Selecciona **Sincronizar cambios** o **Publicar rama** y confirma en GitHub que se vean el código, el manual, las imágenes y el HTML. La URL planificada para la carpeta es `https://github.com/JulianOrtiz84/proyecto_catalogos_libros/tree/main/unidad3_limpieza_transformacion`.
-
-No publiques el Excel ni el CSV completo: el CSV generado ocupa cerca de 200 MB y no hace falta para revisar o ejecutar el código; cualquier persona puede descargar el Excel desde la fuente original.
-
-## 8. Subirlo al foro de Canvas
-
-1. Abre `borrador_publicacion_foro.md`, copia el texto y sustituye el marcador del enlace por la URL de la carpeta de GitHub.
-2. En el editor del foro, pega el texto. Usa la herramienta de insertar imagen para añadir las tres imágenes PNG de `salidas/` donde se indican en el borrador.
-3. Adjunta `informe_online_retail_ii.html` con **Adjuntar**.
-4. Comprueba que el texto y las imágenes se vean en la vista previa y que el enlace abra el repositorio antes de seleccionar **Responder**.
-
-Para el comentario a un compañero, primero lee su aporte y responde a una dificultad o idea concreta con un fragmento de código pertinente. No reutilices una respuesta genérica sin adaptarla a lo que escribió.
-
 ## Referencias
 
 Alvarado Martínez, R. (s. f.). *Limpieza y transformación de datos* [Lectura fundamental 1, Unidad 3]. Módulo Lenguajes de Programación en Ciencia de Datos.
 
 Chen, D. (2012). *Online Retail II* [Conjunto de datos]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D
+
