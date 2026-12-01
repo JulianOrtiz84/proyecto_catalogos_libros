@@ -57,7 +57,7 @@ En `salidas/` aparecerán:
 - `pca_agregados.png`: proyección PCA de agregados numéricos por país y mes.
 - `informe_online_retail_ii.html`: informe autocontenido, con gráficos incrustados, citas y referencias.
 
-El HTML se puede abrir con un navegador. El informe enlaza la carpeta planificada del repositorio público. Verifica que la carpeta ya exista en GitHub antes de entregar el aporte. Si publicas en un repositorio distinto, cambia la variable `link_github` del script y vuelve a ejecutar el programa.
+El informe HTML puede abrirse en un navegador. Incluye las imágenes, las citas y referencias, y un enlace al repositorio público del proyecto.
 
 ## 6. Decisiones del análisis explicadas
 
